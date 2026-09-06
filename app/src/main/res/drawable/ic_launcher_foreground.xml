@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 卡通小树图标 -->
+    <path
+        android:fillColor="#7A5230"
+        android:pathData="M51,58 L57,58 L57,80 L51,80 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,20 C68,20 78,32 74,44 C82,48 82,60 72,62 L36,62 C26,60 26,48 34,44 C30,32 40,20 54,20 Z" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M54,26 C62,26 68,33 66,41 C71,44 71,52 65,54 L43,54 C37,52 37,44 42,41 C40,33 46,26 54,26 Z" />
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M54,70 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFAB91"
+        android:pathData="M54,10 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>
